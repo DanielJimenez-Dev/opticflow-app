@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --cyber: #00f3ff;
+}
+
+/* Reseteo Global para look moderno */
+body {
+    background-color: #050505;
+    color: #ffffff;
+    overflow-x: hidden;
+    /* Fuente sans-serif para eliminar el look de los 90 */
+    font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    margin: 0;
+}
+
+/* Efecto de brillo neón para el título */
+.cyber-glow {
+    text-shadow: 0 0 10px rgba(0, 243, 255, 0.5), 0 0 20px rgba(0, 243, 255, 0.2);
+}
+
+/* Tarjeta con efecto cristal (opcional para tus componentes) */
+.glass-card {
+    background: rgba(10, 10, 10, 0.8);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(0, 243, 255, 0.1);
+}
+
+/* Animación de carga tipo shimmer */
+@keyframes shimmer {
+    100% {
+        transform: translateX(100%);
+    }
+}
